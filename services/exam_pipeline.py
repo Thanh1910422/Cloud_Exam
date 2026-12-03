@@ -1,11 +1,3 @@
-"""
-Quy trình tạo đề dùng chung cho:
-  - lệnh trên máy:  python scripts/build_exam.py --exam-id N
-  - nút trên web:   giáo viên bấm "Tạo câu hỏi" / "Cập nhật đáp án"
-
-Mọi file (PDF đề, file đáp án, ảnh câu hỏi) nằm trên Supabase Storage.
-"""
-
 import io
 import re
 
