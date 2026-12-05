@@ -12,6 +12,6 @@ psycopg2-binary==2.9.13
 python-dotenv==1.2.4
 supabase
 # Đọc PDF đề + file đáp án DOCX ngay trên web (nút "Tạo câu hỏi tự động")
-pymupdf
+pymupdf<2
 python-docx
 pillow
